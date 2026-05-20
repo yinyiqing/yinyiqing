@@ -24,7 +24,7 @@ I'm an undergraduate college student exploring AI, robotics, and the fun parts o
 ## Also
 
 - Member of BJUT-SWIFT.
-- Worked on audio reverse transmission in a collaborative project.
+- Worked on audio reverse transmission for a collaborative project running on both Windows and Linux.
 - Built a small Flask hotel management system while practicing backend logic and databases.
 
 ## Tools I Use
