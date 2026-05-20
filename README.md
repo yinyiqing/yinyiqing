@@ -1,34 +1,27 @@
-# Hi, I'm Yiqing Yin! 👋
+# Hi, I'm Yiqing Yin
 
-🌱 **Currently Learning:** Artificial Intelligence
-💬 **Ask me about:** Anything you like!  
-📫 **How to reach me:** yinyiqing1230@126.com  
-❤️ **Passionate about:** Advancing knowledge ~~
+I'm learning and building around artificial intelligence, with a current focus on deep reinforcement learning, robot navigation, and multi-agent systems.
 
----
-<!--
-## 📊 GitHub Stats
+## Current Focus
 
-<div align="center">
-  
-/![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yinyiqing&theme=monokai&v=1)
-![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yinyiqing&theme=monokai&langs_count=4&v=1)
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yinyiqing&theme=monokai&v=1)
+- Multi-robot navigation with ROS/Gazebo
+- Deep reinforcement learning and TD3
+- CTDE-style multi-agent training
+- Turning experiments into reproducible engineering workflows
 
-</div>
+## Featured Projects
 
+- [Local-Critic Multi-Robot Navigation](https://github.com/yinyiqing/Local-Critic-Multi-Robot-Navigation)  
+  Multi-robot navigation experiments based on TD3, ROS/Gazebo, dynamic reward shaping, and a local-neighborhood critic.
 
+- [Flask Hotel Management System](https://github.com/yinyiqing/flask-hotel-management)  
+  A Flask and SQLite management system covering authentication, permissions, rooms, customers, orders, and basic statistics.
 
-**yinyiqing/yinyiqing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tech Stack
 
-Here are some ideas to get you started:
+Python, PyTorch, ROS Noetic, Gazebo, RViz, Flask, SQLite, JavaScript, HTML/CSS, Linux, Bash.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+
+- Email: yinyiqing1230@126.com
+- GitHub: [github.com/yinyiqing](https://github.com/yinyiqing)
