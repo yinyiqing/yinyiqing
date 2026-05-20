@@ -7,7 +7,7 @@
 
 ---
 
-I'm a 17-year-old student exploring AI, robotics, and the fun parts of building things that actually run.
+I'm an undergraduate student exploring AI, robotics, and the fun parts of building things that actually run.
 
 ## What I'm Exploring
 
