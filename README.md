@@ -21,8 +21,9 @@ I'm an undergraduate college student exploring AI, robotics, and the fun parts o
 - [Local-Critic Multi-Robot Navigation](https://github.com/yinyiqing/Local-Critic-Multi-Robot-Navigation)  
   Some experiments around multi-robot navigation, reinforcement learning, and simulation.
 
-- [Flask Hotel Management System](https://github.com/yinyiqing/flask-hotel-management)  
-  A small Flask project for practicing backend logic, databases, and web app structure.
+## Also
+
+- I have also contributed to [PKUHPC/ShadowDesk-Audio](https://github.com/PKUHPC/ShadowDesk-Audio), a collaborative project around audio-related system tooling.
 
 ## Tools I Use
 
