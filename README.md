@@ -7,7 +7,7 @@
 
 ---
 
-I'm an undergraduate student exploring AI, robotics, and the fun parts of building things that actually run.
+I'm an undergraduate college student exploring AI, robotics, and the fun parts of building things that actually run.
 
 ## What I'm Exploring
 
@@ -26,7 +26,7 @@ I'm an undergraduate student exploring AI, robotics, and the fun parts of buildi
 
 ## Tools I Use
 
-Python, PyTorch, ROS, Gazebo, Flask, SQLite, JavaScript, HTML/CSS, Linux, Bash.
+Python, PyTorch, ROS, Gazebo, Golang, Linux, Bash.
 
 ---
 
