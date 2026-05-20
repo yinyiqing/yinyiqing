@@ -23,7 +23,7 @@ I'm an undergraduate college student exploring AI, robotics, and the fun parts o
 
 ## Also
 
-- I have also contributed to [PKUHPC/ShadowDesk-Audio](https://github.com/PKUHPC/ShadowDesk-Audio), a collaborative project around audio-related system tooling.
+- I have also worked on audio reverse transmission in a collaborative project.
 
 ## Tools I Use
 
