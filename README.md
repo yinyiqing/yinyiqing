@@ -1,27 +1,33 @@
-# Hi, I'm Yiqing Yin
+# Hi, I'm Yiqing Yin! 👋
 
-I'm learning and building around artificial intelligence, with a current focus on deep reinforcement learning, robot navigation, and multi-agent systems.
+🌱 **Currently Learning:** Artificial Intelligence  
+💬 **Ask me about:** Anything you like!  
+📫 **How to reach me:** yinyiqing1230@126.com  
+❤️ **Passionate about:** Advancing knowledge ~~
 
-## Current Focus
+---
 
-- Multi-robot navigation with ROS/Gazebo
-- Deep reinforcement learning and TD3
-- CTDE-style multi-agent training
-- Turning experiments into reproducible engineering workflows
+I'm a 17-year-old student exploring AI, robotics, and the fun parts of building things that actually run.
 
-## Featured Projects
+## What I'm Exploring
+
+- Deep reinforcement learning
+- Robot navigation with ROS/Gazebo
+- Multi-agent systems
+- Python web development
+
+## A Few Things I Built
 
 - [Local-Critic Multi-Robot Navigation](https://github.com/yinyiqing/Local-Critic-Multi-Robot-Navigation)  
-  Multi-robot navigation experiments based on TD3, ROS/Gazebo, dynamic reward shaping, and a local-neighborhood critic.
+  Some experiments around multi-robot navigation, reinforcement learning, and simulation.
 
 - [Flask Hotel Management System](https://github.com/yinyiqing/flask-hotel-management)  
-  A Flask and SQLite management system covering authentication, permissions, rooms, customers, orders, and basic statistics.
+  A small Flask project for practicing backend logic, databases, and web app structure.
 
-## Tech Stack
+## Tools I Use
 
-Python, PyTorch, ROS Noetic, Gazebo, RViz, Flask, SQLite, JavaScript, HTML/CSS, Linux, Bash.
+Python, PyTorch, ROS, Gazebo, Flask, SQLite, JavaScript, HTML/CSS, Linux, Bash.
 
-## Contact
+---
 
-- Email: yinyiqing1230@126.com
-- GitHub: [github.com/yinyiqing](https://github.com/yinyiqing)
+Still learning, still building, still curious.
