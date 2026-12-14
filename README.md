@@ -1,21 +1,23 @@
 # Hi, I'm Yiqing Yin! 👋
 
+I'm an undergraduate student in Artificial Intelligence at BJUT, focusing on 3D Vision, Multi-Robot Navigation, and Embodied AI.
+
 🌱 **Currently Learning:** Artificial Intelligence  
 💬 **Ask me about:** Anything you like!  
-📫 **How to reach me:** yinyiqing1230@126.com  
-❤️ **Passionate about:** Anything ~~
+📫 **How to reach me:** 24025110@emails.bjut.edu.cn
 
 ---
 
-I'm an undergraduate college student exploring AI, robotics, and the fun parts of building things that actually run.
+## Research & Projects
 
-## What I'm Exploring
+- Embodied-VGGT — Preserving reliable local geometry for long-sequence 3D reconstruction
+[arXiv] · [Code]
+- PIRoute — Online routing between frozen policies for decentralized multi-robot navigation
 
-- Deep reinforcement learning
-- Robot navigation with ROS/Gazebo
-- Multi-agent systems
-- Python web development
+## Tech Stack
+Tools: Python, PyTorch, ROS, Gazebo, OpenCV
 
 ---
+
 
 Still learning, still building, still curious.
