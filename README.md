@@ -11,7 +11,7 @@ I'm an undergraduate student in Artificial Intelligence at BJUT, focusing on 3D 
 ## Research & Projects
 
 - Embodied-VGGT — Preserving reliable local geometry for long-sequence 3D reconstruction
-[arXiv] · [Code]
+  
 - PIRoute — Online routing between frozen policies for decentralized multi-robot navigation
 
 ## Tech Stack
