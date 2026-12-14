@@ -20,4 +20,4 @@ Tools: Python, PyTorch, ROS, Gazebo, OpenCV
 ---
 
 
-❤️ **Still learning, still building, still curious.
+❤️ Still learning, still building, still curious.
